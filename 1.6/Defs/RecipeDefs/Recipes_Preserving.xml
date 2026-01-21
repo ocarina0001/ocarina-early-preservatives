@@ -329,7 +329,9 @@
             <thingDefs>
                 <li>RawBerries</li>
             </thingDefs>
-            <categories />
+            <categories>
+                <li MayRequire="vanillaexpanded.vplantse">VCE_Fruit</li>
+            </categories>
             <disallowedThingDefs>
                 <li>VCE_CannedFruit</li>
                 <li>OCARINA_PreservedFruit</li>
@@ -388,7 +390,9 @@
             <thingDefs>
                 <li>RawBerries</li>
             </thingDefs>
-            <categories />
+            <categories>
+                <li MayRequire="vanillaexpanded.vplantse">VCE_Fruit</li>
+            </categories>
             <disallowedThingDefs>
                 <li>VCE_CannedFruit</li>
                 <li>OCARINA_PreservedFruit</li>
