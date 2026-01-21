@@ -57,7 +57,10 @@
                 <li>VCE_CannedFish</li>
                 <li>OCARINA_PreservedMeat</li>
             </disallowedThingDefs>
-            <disallowedCategories />
+            <disallowedCategories>
+                <li MayRequire="vanillaexpanded.vcef">VCEF_RawFishCategory</li>
+                <li MayRequire="ludeon.rimworld.odyssey">Fish</li>
+            </disallowedCategories>
             <thingDefs>
                 <li>VCE_Salt</li>
                 <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Salt</li>
@@ -71,7 +74,10 @@
                 <li>Meat_Human</li>
                 <li>Meat_Megaspider</li>
             </disallowedThingDefs>
-            <disallowedCategories />
+            <disallowedCategories>
+                <li MayRequire="vanillaexpanded.vcef">VCEF_RawFishCategory</li>
+                <li MayRequire="ludeon.rimworld.odyssey">Fish</li>
+            </disallowedCategories>
             <thingDefs>
                 <li>VCE_Salt</li>
                 <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Salt</li>
@@ -123,7 +129,10 @@
                 <li>VCE_CannedFish</li>
                 <li>OCARINA_PreservedMeat</li>
             </disallowedThingDefs>
-            <disallowedCategories />
+            <disallowedCategories>
+                <li MayRequire="vanillaexpanded.vcef">VCEF_RawFishCategory</li>
+                <li MayRequire="ludeon.rimworld.odyssey">Fish</li>
+            </disallowedCategories>
             <thingDefs>
                 <li>VCE_Salt</li>
                 <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Salt</li>
@@ -137,7 +146,10 @@
                 <li>Meat_Human</li>
                 <li>Meat_Megaspider</li>
             </disallowedThingDefs>
-            <disallowedCategories />
+            <disallowedCategories>
+                <li MayRequire="vanillaexpanded.vcef">VCEF_RawFishCategory</li>
+                <li MayRequire="ludeon.rimworld.odyssey">Fish</li>
+            </disallowedCategories>
             <thingDefs>
                 <li>VCE_Salt</li>
                 <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Salt</li>
@@ -328,6 +340,9 @@
         <fixedIngredientFilter>
             <thingDefs>
                 <li>RawBerries</li>
+                <li>VCE_RawSugar</li>
+                <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Sugar</li>
+                <li>Steel</li>
             </thingDefs>
             <categories>
                 <li MayRequire="vanillaexpanded.vplantse">VCE_Fruit</li>
@@ -340,6 +355,9 @@
         <defaultIngredientFilter>
             <thingDefs>
                 <li>RawBerries</li>
+                <li>VCE_RawSugar</li>
+                <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Sugar</li>
+                <li>Steel</li>
             </thingDefs>
             <categories>
                 <li MayRequire="vanillaexpanded.vplantse">VCE_Fruit</li>
@@ -389,6 +407,8 @@
         <fixedIngredientFilter>
             <thingDefs>
                 <li>RawBerries</li>
+                <li>VCE_RawSugar</li>
+                <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Sugar</li>
             </thingDefs>
             <categories>
                 <li MayRequire="vanillaexpanded.vplantse">VCE_Fruit</li>
@@ -401,6 +421,8 @@
         <defaultIngredientFilter>
             <thingDefs>
                 <li>RawBerries</li>
+                <li>VCE_RawSugar</li>
+                <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Sugar</li>
             </thingDefs>
             <categories>
                 <li MayRequire="vanillaexpanded.vplantse">VCE_Fruit</li>
@@ -460,6 +482,37 @@
             <li>VCE_CanningMachine</li>
         </recipeUsers>
         <researchPrerequisite>VCE_CondimentsResearch</researchPrerequisite>
+        <fixedIngredientFilter>
+            <categories>
+                <li>FoodRaw</li>
+            </categories>
+            <specialFiltersToDisallow>
+                <li>AllowPlantFood</li>
+            </specialFiltersToDisallow>
+            <thingDefs>
+                <li>VCE_Salt</li>
+                <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Salt</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <defaultIngredientFilter>
+            <categories>
+                <li>FoodRaw</li>
+            </categories>
+            <thingDefs>
+                <li>VCE_Salt</li>
+                <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Salt</li>
+            </thingDefs>
+            <disallowedCategories>
+                <li>EggsFertilized</li>
+            </disallowedCategories>
+            <disallowedThingDefs>
+                <li>Meat_Human</li>
+                <li>Meat_Megaspider</li>
+                <li>InsectJelly</li>
+                <li MayRequire="Ludeon.RimWorld.Anomaly">Meat_Twisted</li>
+            </disallowedThingDefs>
+        </defaultIngredientFilter>
+        <workSkill>Cooking</workSkill>
     </RecipeDef>
 
     <RecipeDef ParentName="CookMealBase">
@@ -510,6 +563,37 @@
             <li>VCE_CanningMachine</li>
         </recipeUsers>
         <researchPrerequisite>VCE_CondimentsResearch</researchPrerequisite>
+        <fixedIngredientFilter>
+            <categories>
+                <li>FoodRaw</li>
+            </categories>
+            <specialFiltersToDisallow>
+                <li>AllowPlantFood</li>
+            </specialFiltersToDisallow>
+            <thingDefs>
+                <li>VCE_Salt</li>
+                <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Salt</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <defaultIngredientFilter>
+            <categories>
+                <li>FoodRaw</li>
+            </categories>
+            <thingDefs>
+                <li>VCE_Salt</li>
+                <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Salt</li>
+            </thingDefs>
+            <disallowedCategories>
+                <li>EggsFertilized</li>
+            </disallowedCategories>
+            <disallowedThingDefs>
+                <li>Meat_Human</li>
+                <li>Meat_Megaspider</li>
+                <li>InsectJelly</li>
+                <li MayRequire="Ludeon.RimWorld.Anomaly">Meat_Twisted</li>
+            </disallowedThingDefs>
+        </defaultIngredientFilter>
+        <workSkill>Cooking</workSkill>
     </RecipeDef>
 
 </Defs>
